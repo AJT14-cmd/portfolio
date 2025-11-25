@@ -31,7 +31,7 @@ A beginner-friendly React application that generates memes using the Imgflip API
    
    The app requires free Imgflip API credentials to generate memes.
    
-   [For this starter repo, use existing credntials for workshop purposes]
+   [For this starter repo, use existing credential for workshop purposes]
 
 4. **Start the development server:**
    ```bash
